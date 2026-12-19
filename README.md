@@ -1,3 +1,11 @@
+![Barecell](docs/cover.svg)
+
+<p><b>LTE on a $5 ESP32-S3: no modem chip, no SIM card.</b><br>The chip's Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, a real IP address and plain UDP and TCP sockets. Includes a receive-only cell scanner.</p>
+
+> Barecell is our build of [NoModem](https://github.com/jonathanmuller/NoModem) by Jonathan Muller, under its AGPL-3.0 licence. Changed here (December 2026): the name and this header. Everything below is the original project's README.
+
+---
+
 <div align="center">
 
 # NoModem: LTE on a $5 ESP32-S3
